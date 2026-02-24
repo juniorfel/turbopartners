@@ -1,0 +1,19 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+
+# HTTrack leftovers
+hts-cache/
+cookies.txt
+hts-log.txt
+
+# Script files
+reorganize.ps1
+reorganize.py
