@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 58" width="310" height="58">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&amp;display=swap');
+    </style>
+  </defs>
+  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle"
+        font-family="'League Spartan', sans-serif" font-weight="800" font-size="48"
+        fill="#EE7E36" letter-spacing="3">AKAIZEN</text>
+</svg>

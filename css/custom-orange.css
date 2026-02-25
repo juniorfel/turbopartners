@@ -1,0 +1,197 @@
+/* ========================================
+   NOVA IDENTIDADE VISUAL - LARANJA #EE7E36
+   ======================================== */
+
+:root {
+  --primary-orange: #EE7E36;
+  --primary-orange-light: #FF9664;
+  --primary-orange-dark: #C85A2C;
+  --warm-dark: #1a1410;
+  --warm-black: #0f0d0a;
+  --warm-gray: #2a2420;
+  --accent-warm: #D96A3A;
+}
+
+/* Hero Section - Novo Gradiente Quente */
+.section.home1 {
+  background: linear-gradient(135deg, #0f0d0a 0%, #1a1410 50%, #2a2420 100%) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.section.home1::before {
+  content: '';
+  position: absolute;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(238, 126, 54, 0.15) 0%, transparent 70%);
+  top: -200px;
+  right: -200px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.section.home1::after {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255, 150, 100, 0.08) 0%, transparent 70%);
+  bottom: -150px;
+  left: -150px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Gradientes de Seções */
+.section.padding4.relative5 {
+  background: linear-gradient(135deg, #1a1410 0%, #2a2420 50%, #1a1410 100%) !important;
+  position: relative;
+}
+
+.section.padding4.relative5::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(238, 126, 54, 0.12) 0%, transparent 70%);
+  top: 10%;
+  right: 5%;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Seção de Performance */
+.section.padding3.bg1 {
+  background: linear-gradient(180deg, #0f0d0a 0%, #1a1410 50%, #2a2420 100%) !important;
+  position: relative;
+}
+
+.section.padding3.bg1::before {
+  content: '';
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(238, 126, 54, 0.10) 0%, transparent 70%);
+  bottom: -200px;
+  right: -200px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Cards com Glow Sutil */
+
+.card,
+.review-card {
+  position: relative;
+  border: 1px solid rgba(238, 126, 54, 0.2);
+  transition: all 0.3s ease;
+}
+
+.site-card:hover,
+.card:hover,
+.review-card:hover {
+  border-color: rgba(238, 126, 54, 0.4);
+  box-shadow: 0 0 20px rgba(238, 126, 54, 0.15);
+}
+
+/* Vídeos - Glow Sutil */
+.w-video,
+.phone__video,
+.review-video {
+  border-color: rgba(238, 126, 54, 0.2);
+  transition: all 0.3s ease;
+}
+
+.w-video:hover,
+.phone__video:hover,
+.review-video:hover {
+  box-shadow: 0 0 30px rgba(238, 126, 54, 0.2);
+}
+
+/* Botões com Nova Cor */
+.w-button,
+button {
+  background-color: #EE7E36 !important;
+  transition: all 0.3s ease;
+}
+
+.w-button:hover,
+button:hover {
+  background-color: #C85A2C !important;
+  box-shadow: 0 8px 24px rgba(238, 126, 54, 0.25);
+}
+
+/* Links com Destaque */
+a {
+  color: #EE7E36;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #FF9664;
+}
+
+/* Orbita com Nova Cor */
+.orbita3 {
+  background: linear-gradient(135deg, #1a1410 0%, #2a2420 100%) !important;
+  border: 1px solid rgba(238, 126, 54, 0.1);
+}
+
+/* Gradientes em Elementos */
+.gradient1 {
+  -webkit-text-fill-color: transparent !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+}
+
+
+/* Seções com Padrão Quente */
+.section.padding4.bg2 {
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%) !important;
+}
+
+/* Efeito de Glow em Elementos Importantes */
+.cta-fixed__button,
+.ventures-card__button {
+  background-color: #EE7E36 !important;
+  box-shadow: 0 0 20px rgba(238, 126, 54, 0.3);
+  transition: all 0.3s ease;
+}
+
+.cta-fixed__button:hover,
+.ventures-card__button:hover {
+  background-color: #C85A2C !important;
+  box-shadow: 0 0 30px rgba(238, 126, 54, 0.4);
+}
+
+/* Overlay Sutil para Vídeos (se necessário) */
+.video-overlay {
+  background: radial-gradient(circle at center, rgba(238, 126, 54, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Shapes Abstratos */
+.abstract-shape {
+  background: linear-gradient(135deg, rgba(238, 126, 54, 0.1) 0%, rgba(255, 150, 100, 0.05) 100%);
+}
+
+/* Logo Size Constraints — 129×48 */
+.header__logo__image {
+  width: 129px;
+  height: 48px;
+}
+
+.menu-mobile__logo__image {
+  width: 129px;
+  height: 48px;
+}
+
+.footer-social__logo {
+  width: 129px;
+  height: 48px;
+}
