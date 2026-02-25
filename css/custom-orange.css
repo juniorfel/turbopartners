@@ -195,3 +195,16 @@ a:hover {
   width: 129px;
   height: 48px;
 }
+
+/* Recolorir TODOS os ícones para laranja #EE7E36 */
+.auto-card__icon,
+.auto-card__icon.tech,
+.creator-card__icon,
+.valores-card__icon,
+.oportunidades-card__icon,
+.alem-card__icon,
+.developer-card__icon,
+.number-card__icon,
+.highlight__icon {
+  filter: sepia(1) saturate(5) hue-rotate(-15deg) brightness(1.1);
+}

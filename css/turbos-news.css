@@ -2690,7 +2690,7 @@ textarea.w-select {
 }
 
 .textblock1.green {
-  color: var(--green);
+  color: var(--blue);
   text-transform: uppercase;
   font-size: 14px;
 }
@@ -2847,7 +2847,7 @@ textarea.w-select {
 }
 
 .text1.feat1 {
-  color: var(--green);
+  color: var(--blue);
   text-transform: uppercase;
   font-weight: 500;
 }
@@ -3224,7 +3224,7 @@ textarea.w-select {
   url("../66b133de7dfc249de26f9fc6_card1.png");
   background-position: 50% 0, 100% 0;
   background-size: cover, auto;
-  border-color: #3b4664;
+  border-color: #EE7E36;
 }
 
 .graph1.bg2 {
@@ -3240,7 +3240,7 @@ textarea.w-select {
 
 .graph1.bg2:hover {
   background-image: linear-gradient(120deg, #EE7E364f, #02081f00 41%), linear-gradient(#0000, #0000);
-  border-color: #3b4664;
+  border-color: #EE7E36;
 }
 
 .graph1.bg1 {
@@ -3334,7 +3334,7 @@ textarea.w-select {
 
 .graph2.whats2:hover {
   background-image: linear-gradient(135deg, #EE7E3673, #fff0 50%);
-  border-color: #3b4664;
+  border-color: #EE7E36;
 }
 
 .graph2.cartoes {
@@ -3344,7 +3344,7 @@ textarea.w-select {
 
 .graph2.cartoes:hover {
   background-image: linear-gradient(117deg, #EE7E3661, #fff0 40%);
-  border-color: #3b4664;
+  border-color: #EE7E36;
 }
 
 .infite-swiper {
@@ -3768,7 +3768,7 @@ textarea.w-select {
 }
 
 .auto-title__subtext {
-  color: #3cc2a2;
+  color: #EE7E36;
 }
 
 .auto-title__heading {
@@ -3978,7 +3978,7 @@ textarea.w-select {
 }
 
 .review-title__text {
-  color: var(--green);
+  color: var(--blue);
   letter-spacing: .7px;
   text-transform: uppercase;
   font-weight: 400;
@@ -4214,7 +4214,7 @@ textarea.w-select {
 }
 
 .case-hero__text {
-  color: #3cc2a2;
+  color: #EE7E36;
   letter-spacing: .7px;
   font-size: 14px;
   line-height: 24px;
@@ -4238,7 +4238,7 @@ textarea.w-select {
 }
 
 .faq-hero__text {
-  color: var(--green);
+  color: var(--blue);
   letter-spacing: .7px;
   text-transform: uppercase;
   font-size: 14px;
@@ -5990,7 +5990,7 @@ textarea.w-select {
 }
 
 .integra-card__price {
-  color: var(--green);
+  color: var(--blue);
   font-size: 16px;
 }
 
@@ -6048,7 +6048,7 @@ textarea.w-select {
 }
 
 .destaque {
-  color: var(--green);
+  color: var(--blue);
 }
 
 .ventures-card__line1 {
@@ -6081,7 +6081,7 @@ textarea.w-select {
 }
 
 .textblock2 {
-  color: var(--green);
+  color: var(--blue);
   font-size: 16px;
 }
 
@@ -6231,7 +6231,7 @@ textarea.w-select {
 }
 
 .valores-title__sub {
-  color: var(--green);
+  color: var(--blue);
   text-align: center;
   text-transform: uppercase;
   font-size: 16px;
@@ -6414,7 +6414,7 @@ textarea.w-select {
 }
 
 .musso__sub-title {
-  color: var(--green);
+  color: var(--blue);
   text-transform: uppercase;
   font-size: 16px;
   font-weight: 500;
@@ -6549,7 +6549,7 @@ textarea.w-select {
 }
 
 .card__content__number {
-  color: var(--green);
+  color: var(--blue);
   background-color: #211f32;
   border-radius: 4px;
   justify-content: center;
@@ -6653,7 +6653,7 @@ textarea.w-select {
 }
 
 .creator__text {
-  color: var(--green);
+  color: var(--blue);
   text-align: center;
   font-size: 16px;
 }
@@ -7288,7 +7288,7 @@ textarea.w-select {
 .c-tab-link {
   color: #fff;
   background-color: #0000;
-  border: .5px solid #313555;
+  border: .5px solid #554531;
   border-radius: 8px;
   flex-flow: column;
   justify-content: center;
@@ -7302,7 +7302,7 @@ textarea.w-select {
   color: #fff;
   background-color: #0000;
   background-image: linear-gradient(90deg, #13152600, rgba(238, 126, 54, 0.34));
-  border: .5px solid #313555;
+  border: .5px solid #554531;
   border-radius: 8px;
   flex-flow: column;
   justify-content: center;
@@ -7344,7 +7344,7 @@ textarea.w-select {
 }
 
 .c-tab-pane {
-  border: .5px solid #232743;
+  border: .5px solid #554531;
   border-radius: 8px;
   padding: 16px;
   box-shadow: 0 0 12px 12px #acacac33;
@@ -7672,7 +7672,7 @@ textarea.w-select {
 .bold-text-3,
 .bold-text-4,
 .bold-text-5 {
-  color: var(--green);
+  color: var(--blue);
 }
 
 .tp-marcas__hero {
